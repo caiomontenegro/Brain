@@ -1,3 +1,9 @@
+
+O que é o Ferrovia
+Como que é um agente de Ia, como cria-lo?
+Como usar o kiro IDE e CLI
+
+
 Coisas interessantes para envolver estudo com IA:  
 
 - Refatoração de funções complexas em unidades menores e reutilizáveis.
