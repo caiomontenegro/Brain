@@ -18,35 +18,14 @@ glpat-ypH_1Aquv1L8slyPnZE7Om86MQp1OmI2CA.01.0y053moyc
 
 
 
+A equipe de MKT precisa atualizar as FAQ's no Strapi.
+
 
 # Daily:
 
-Fizemos deploy do Conta Digital
-Coleta de evidencias e encerramento.
-Checkpoint do Marketing com Felipe
-VM pessoal do MKT
-Falha na autenticação do CNPJ
-Deploy
-Regulatória de remoção de termo Bank.
-
-
-
-
-Em prod encontramos um novo detalhe de ajuste 
-Retomei a atividade de migração do Strapi 5. 
-Validei uma tarefa do Marcio do ajuste do Conta Digital.
-
-
-resolver o MR - https://gitlab.interno.testegerencianet.com.br/marketing/portal-frontend/-/merge_requests/1187
-
-
-1 - @diego.geronymo solicitou uma nova tarefa a respeito de rota user no MS-Marketing
-2 - Nova tarefa regulatória de remoção do termo BANK ( Em mapeamento )
-3 - Home do portal será adiada? Ainda não recebemos nenhuma documentação, como estipular um prazo dessa forma?
-4 - Acionamento do @Leonardo Silva do portal-backend forçando Cluster.
-5 - Instalação VM do pessoal do MKT
-
-
+Recebemos um warning no canal de alertas do MKT que o Felipe Criou.
+Investigação
+Criei o ticket para tratarmos
 
 
 # Script de planejamento:
